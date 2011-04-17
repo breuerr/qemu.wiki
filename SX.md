@@ -20,3 +20,46 @@ IEEE Computer Graphics, Jan 1995 (Vol 15, Issue 1) pp. 51-61
 - instruction queue is 64 entry, 32-bit wide
 - memory instructions have a count of 1 to 32
 - processor instructions have a count of 1 to 16
+
+## Processor Instructions
+**ALU**  
+add[v|s|i]  
+sub[v|s|i]  
+or[v|i]  
+and[v|s|i]  
+xor[v|s|i]  
+abs  
+mul  
+
+**Vector to scaler**  
+sum  
+dot  
+
+**Shift**  
+sra[v|i]  
+srl[v|i]  
+sll[v|i]  
+slf[s|i]  
+
+**Compare, select, and rop**  
+cmp[v|s]  
+sel[v|s|b]  
+rop[l|b|m]  
+
+**Misc**  
+saxp  
+scat  
+gath  
+delt  
+plot  
+
+## Memory Instructions
+ld[b|s|c|q|l|p]d  
+ld[b|s|q|l]a  
+st[b|s|c|q|l|p]d  
+st[b|s|q|l]a  
+
+**Memory options**  
+precision  
+conditional store  
+clamp  
