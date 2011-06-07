@@ -21,7 +21,7 @@ For example: `setenv output-device screen:r1024x768x60` then reset.
 Custom resolutions are possible, see [cg14 custom resolutions](http://mail-index.netbsd.org/port-sparc/2008/08/08/msg000133.html)  
 
 Solaris still fails to display anything useful because the SX accelerator is not implemented.  
-The dummy DBRI device needs to be disabled for Solaris, use `setenv sbus-probe-list f`
+The dummy DBRI device needs to be disabled for Solaris, use `setenv sbus-probe-list f` then reset.
 
 More info on booting Solaris at <http://tyom.blogspot.com/>
 
