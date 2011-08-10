@@ -1,3 +1,4 @@
+# Overview
 [QEMU](http://wiki.qemu.org/Main_Page) with cg14 video for the [SPARCstation 20](http://en.wikipedia.org/wiki/SPARCstation_20) emulation.
 
 Example usage:
@@ -20,9 +21,10 @@ Once in OBP, the following resolution options are available:
 For example: `setenv output-device screen:r1024x768x60` then reset.  
 Custom resolutions are possible, see [cg14 custom resolutions](http://mail-index.netbsd.org/port-sparc/2008/08/08/msg000133.html)  
 
-Solaris still fails to display anything useful because the SX accelerator is not implemented.  
-The dummy DBRI device needs to be disabled for Solaris, use `setenv sbus-probe-list f` then reset.
+### Solaris notes
+- X server display doesn't work because the SX accelerator is not implemented.
+- when booting, run `boot net` first to initialize ledma, otherwise the network driver either hangs or crashes.
+- More info on booting Solaris at <http://tyom.blogspot.com/>
 
-More info on booting Solaris at <http://tyom.blogspot.com/>
-
+### More info
 Documentation for [[cg14]] (the frame buffer) and [[SX]] (the acceleration).
