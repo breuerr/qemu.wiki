@@ -24,7 +24,8 @@ Custom resolutions are possible, see [cg14 custom resolutions](http://mail-index
 ### Solaris notes
 - X server display doesn't work because the SX accelerator is not implemented.
 - when booting, run `boot net` first to initialize ledma, otherwise the network driver either hangs or crashes.
-- More info on booting Solaris at <http://tyom.blogspot.com/>
+- See also <http://tyom.blogspot.com/>
 
-### More info
-Documentation for [[cg14]] (the frame buffer) and [[SX]] (the acceleration).
+### Documentation
+- [[cg14]] (the frame buffer)
+- [[SX]] (the acceleration)
