@@ -2,7 +2,9 @@
 The SX is an integer vector processor built into the memory controller of the [SPARCstation 20](http://en.wikipedia.org/wiki/SPARCstation_20) and primarily used for accelerating the [[cg14]] framebuffer under Solaris.  Also known as Sun Pixel Arithmetic Memory, or SPAM for short.
 
 ## Documentation and Related papers
-Official documentation on how to program the SX is non-existent.  However, here are some bits and pieces that highlight the functionality:
+Official documentation on how to program the SX is hard to come by. See http://my.opera.com/Macallan/blog/2013/02/07/better-late-than-never
+
+Also, here are some bits and pieces that highlight the functionality:
 
 [Platform Notes: SPARCstation 10SX and SPARCstation 20 System Configuration Guide](http://docs.oracle.com/cd/E19455-01/806-2222-10/806-2222-10.pdf)  
 mentions "Sun Pixel Arithmetic Memory" on page V
