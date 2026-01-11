@@ -7,7 +7,7 @@ Official documentation on how to program the SX is hard to come by. See https://
 Also, here are some bits and pieces that highlight the functionality:
 
 [Platform Notes: SPARCstation 10SX and SPARCstation 20 System Configuration Guide](http://docs.oracle.com/cd/E19455-01/806-2222-10/806-2222-10.pdf)  
-mentions "Sun Pixel Arithmetic Memory" on page V
+mentions "Sun Pixel Arithmetic Memory" on page "v" (pdf page 5)
 
 [SunDiag User's Guide: Addendum for SMCC Hardware](http://docs.oracle.com/cd/E19457-01/801-7263/801-7263.pdf)  
 see section 2.7 for sxtest
